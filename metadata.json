@@ -1,0 +1,6 @@
+{
+  "name": "Deckcraft",
+  "description": "Customer pitch and QBR deck builder that turns product briefs and key metrics into structured Google Slides presentations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
